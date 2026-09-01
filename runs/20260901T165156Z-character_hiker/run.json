@@ -1,0 +1,149 @@
+{
+  "character": "character_hiker",
+  "danger": 5,
+  "ended_at": "2026-09-01T17:01:40.430Z",
+  "last_captured_at": "2026-09-01T17:00:50.146Z",
+  "run_id": "20260901T165156Z-character_hiker",
+  "snapshots": [
+    {
+      "captured_at": "2026-09-01T16:51:56.176Z",
+      "digest": "2c467666305c7141ddaf6f35c32fc53a86de6a98a8593b281a9a0391073115bd",
+      "file": "0001.json",
+      "waves_cleared": 1
+    },
+    {
+      "captured_at": "2026-09-01T16:52:17.169Z",
+      "digest": "8b0bd5dad61601d5fa7cc1379e6d0db560f5b5a0e652687380f033638e220208",
+      "file": "0002.json",
+      "waves_cleared": 1
+    },
+    {
+      "captured_at": "2026-09-01T16:52:42.267Z",
+      "digest": "6685adb6d0ba30108456c4db765a27f5ca0b5885b3f9741fbc2caa01660f6fc9",
+      "file": "0003.json",
+      "waves_cleared": 1
+    },
+    {
+      "captured_at": "2026-09-01T16:52:48.571Z",
+      "digest": "47051ecd8a8275f2cc123ce9ca90fb68de72b4986c67ff04c20df095f52ee956",
+      "file": "0004.json",
+      "waves_cleared": 2
+    },
+    {
+      "captured_at": "2026-09-01T16:52:56.959Z",
+      "digest": "84fc376d12807800e9d5b0574615e37c7ef954c1e1b002b609094f94fc6bf98e",
+      "file": "0005.json",
+      "waves_cleared": 2
+    },
+    {
+      "captured_at": "2026-09-01T16:53:28.310Z",
+      "digest": "12db69ce27c15870388bb51229f6b14e34888e904b141198d2f7b2973e636a59",
+      "file": "0006.json",
+      "waves_cleared": 2
+    },
+    {
+      "captured_at": "2026-09-01T16:53:36.681Z",
+      "digest": "c82b2751dd1f62e5f902e5844a713b86eeb1069d62beb3aa2ccf4c4cc1705416",
+      "file": "0007.json",
+      "waves_cleared": 3
+    },
+    {
+      "captured_at": "2026-09-01T16:53:55.582Z",
+      "digest": "56fc1275e62c76975be704fb2d573b18d1aa03e5310996b220bc117693d99495",
+      "file": "0008.json",
+      "waves_cleared": 3
+    },
+    {
+      "captured_at": "2026-09-01T16:54:31.064Z",
+      "digest": "3c6025fcee08fd4385d473fdeebbeff3c4646eb2100963f84a8b6443db0381be",
+      "file": "0009.json",
+      "waves_cleared": 3
+    },
+    {
+      "captured_at": "2026-09-01T16:54:41.533Z",
+      "digest": "379e783a3ff6773527acac329e9af3c8fee152d25dfd328830381edef6b7852c",
+      "file": "0010.json",
+      "waves_cleared": 4
+    },
+    {
+      "captured_at": "2026-09-01T16:54:58.300Z",
+      "digest": "ac5fb92cd120b90b8b0a46c5733addf0cf2837aeea643e62a25f058e18935691",
+      "file": "0011.json",
+      "waves_cleared": 4
+    },
+    {
+      "captured_at": "2026-09-01T16:55:38.121Z",
+      "digest": "58ed6ac040414fbbaa7b11dba4104e75cf961068b4445870879084ad4d1397c5",
+      "file": "0012.json",
+      "waves_cleared": 4
+    },
+    {
+      "captured_at": "2026-09-01T16:55:48.559Z",
+      "digest": "b6a6f9319e1aeada304723aa81acb85ffc0f6e91b5724e95b0950d75326fc647",
+      "file": "0013.json",
+      "waves_cleared": 5
+    },
+    {
+      "captured_at": "2026-09-01T16:56:28.433Z",
+      "digest": "6fab60778268edcf33ae3da5438e63c89ebbe77ef2924273a63fd38672ec5830",
+      "file": "0014.json",
+      "waves_cleared": 5
+    },
+    {
+      "captured_at": "2026-09-01T16:57:12.367Z",
+      "digest": "2904eab0ed2f166a7ec8139ff5ff7d30e50bc2e1c4251e28d60fa928828506c0",
+      "file": "0015.json",
+      "waves_cleared": 5
+    },
+    {
+      "captured_at": "2026-09-01T16:57:22.796Z",
+      "digest": "fb8f9aa8a1d84816d9f452c2ffd184cec1697cf9a16dee3b1cf5c56d982cccec",
+      "file": "0016.json",
+      "waves_cleared": 6
+    },
+    {
+      "captured_at": "2026-09-01T16:58:15.225Z",
+      "digest": "11c41cfab3953ccfcee423957b4c24dc13dea586cb84b58bea84f33ac212ff81",
+      "file": "0017.json",
+      "waves_cleared": 6
+    },
+    {
+      "captured_at": "2026-09-01T16:59:05.502Z",
+      "digest": "2956bc3c434c103b1d0f418baaff9416a932f11061b3242f3261f75a485bce8c",
+      "file": "0018.json",
+      "waves_cleared": 6
+    },
+    {
+      "captured_at": "2026-09-01T16:59:09.657Z",
+      "digest": "ebc29054bbd959fcdcc373efcbee3835a782a3d2fb3aa9e3b0bef266c822af08",
+      "file": "0019.json",
+      "waves_cleared": 7
+    },
+    {
+      "captured_at": "2026-09-01T16:59:24.231Z",
+      "digest": "3dea6982d83300542d173318082a9b7aac71d96a174e636ec86bf644bfc86860",
+      "file": "0020.json",
+      "waves_cleared": 7
+    },
+    {
+      "captured_at": "2026-09-01T17:00:20.817Z",
+      "digest": "280cd04a3e4387858910f0ac659ca487f0544e9fd32cfb1eb96f97152beaa4aa",
+      "file": "0021.json",
+      "waves_cleared": 7
+    },
+    {
+      "captured_at": "2026-09-01T17:00:27.102Z",
+      "digest": "bdcfd62cc04c90b06ce9370dc871dff014d17c2a2b86bbbf30ed9ad2e0e2ee41",
+      "file": "0022.json",
+      "waves_cleared": 8
+    },
+    {
+      "captured_at": "2026-09-01T17:00:50.146Z",
+      "digest": "8c4b9baa2037817e9b0c3d20855173f743ac2f0a9c7e0a36e7c18fa56f049003",
+      "file": "0023.json",
+      "waves_cleared": 8
+    }
+  ],
+  "started_at": "2026-09-01T16:51:56.175Z",
+  "zone": 0
+}
