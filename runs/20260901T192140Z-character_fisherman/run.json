@@ -1,0 +1,41 @@
+{
+  "character": "character_fisherman",
+  "danger": 3,
+  "ended_at": "2026-09-01T19:22:53.811Z",
+  "last_captured_at": "2026-09-01T19:22:51.729Z",
+  "run_id": "20260901T192140Z-character_fisherman",
+  "snapshots": [
+    {
+      "captured_at": "2026-09-01T19:21:40.830Z",
+      "digest": "a050dc5fe069270365df92e5b8328e6b3167f778e998dbcaf85487c1227ab666",
+      "file": "0001.json",
+      "waves_cleared": 1
+    },
+    {
+      "captured_at": "2026-09-01T19:21:57.547Z",
+      "digest": "51032ea554fcdecc16a97149736ab84382442c5524880d5c2e04675c01f8dbba",
+      "file": "0002.json",
+      "waves_cleared": 1
+    },
+    {
+      "captured_at": "2026-09-01T19:22:22.407Z",
+      "digest": "5bf4598f696e9aba89467871e1f7c2db50c346d7126de96f9590a8c219860d47",
+      "file": "0003.json",
+      "waves_cleared": 1
+    },
+    {
+      "captured_at": "2026-09-01T19:22:34.962Z",
+      "digest": "904ec82a7f0403330011434d80658d52b88acd297240001d4773dc80a00383c4",
+      "file": "0004.json",
+      "waves_cleared": 2
+    },
+    {
+      "captured_at": "2026-09-01T19:22:51.729Z",
+      "digest": "61985c9a2376e62b1f6a61423c92209f0c4b7226e4f8e252250071eb0184e187",
+      "file": "0005.json",
+      "waves_cleared": 2
+    }
+  ],
+  "started_at": "2026-09-01T19:21:40.829Z",
+  "zone": 0
+}

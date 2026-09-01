@@ -1,0 +1,162 @@
+{
+  "drill_id": "20260901T191426Z-6d36",
+  "opened_at": "20260901T191426Z",
+  "game_version": "1.1.12.0.beta-3",
+  "proposal": null,
+  "card": {
+    "identity": "withheld",
+    "game_version": "1.1.12.0.beta-3",
+    "zone": "base",
+    "modifiers": [
+      {
+        "kind": "effect",
+        "key": "stat_max_hp",
+        "value": 5
+      },
+      {
+        "kind": "effect",
+        "key": "stat_harvesting",
+        "value": 20
+      },
+      {
+        "kind": "effect",
+        "key": "item_bait",
+        "value": 1
+      },
+      {
+        "kind": "effect",
+        "key": "item_bait",
+        "value": -100
+      },
+      {
+        "kind": "gain_stat_for_every_stat_effect",
+        "key": "stat_harvesting",
+        "value": 2
+      },
+      {
+        "kind": "effect",
+        "key": "upgraded_baits",
+        "value": 1
+      },
+      {
+        "kind": "effect",
+        "key": "enemy_gold_drops",
+        "value": -50
+      }
+    ],
+    "starting_items": [],
+    "starting_weapon": {
+      "id": "weapon_knife_1",
+      "name_key": "WEAPON_KNIFE",
+      "weapon_id": "weapon_knife",
+      "class": "melee",
+      "sets": [
+        "set_precise"
+      ],
+      "tier": 0,
+      "stats": {
+        "cooldown": 25,
+        "damage": 9,
+        "accuracy": 1.0,
+        "crit_chance": 0.2,
+        "crit_damage": 2.5,
+        "min_range": 0,
+        "max_range": 150,
+        "knockback": 2,
+        "knockback_piercing": 0.0,
+        "can_have_positive_knockback": true,
+        "can_have_negative_knockback": false,
+        "effect_scale": 1.0,
+        "scaling_stats": [
+          [
+            "stat_melee_damage",
+            0.8
+          ]
+        ],
+        "lifesteal": 0.0,
+        "is_healing": false,
+        "recoil": 25,
+        "recoil_duration": 0.1,
+        "additional_cooldown_every_x_shots": -1,
+        "additional_cooldown_multiplier": -1.0,
+        "speed_percent_modifier": 0,
+        "deal_dmg_on_return": false,
+        "attack_type": 0,
+        "alternate_attack_type": false
+      }
+    },
+    "starting_pool": {
+      "weapons": [
+        "weapon_rock_1",
+        "weapon_spear_1",
+        "weapon_fighting_stick_1",
+        "weapon_spiky_shield_1",
+        "weapon_torch_1",
+        "weapon_stick_1",
+        "weapon_sharp_tooth_1",
+        "weapon_plank_1",
+        "weapon_pruner_1",
+        "weapon_scissors_1",
+        "weapon_pistol_1",
+        "weapon_smg_1",
+        "weapon_crossbow_1",
+        "weapon_double_barrel_shotgun_1",
+        "weapon_laser_gun_1",
+        "weapon_revolver_1",
+        "weapon_shredder_1",
+        "weapon_slingshot_1",
+        "weapon_icicle_1"
+      ],
+      "by_delivery": {
+        "melee": 10,
+        "ranged": 9
+      }
+    }
+  },
+  "truth": {
+    "character_id": "character_fisherman",
+    "name_key": "CHARACTER_FISHERMAN",
+    "zone": "base",
+    "wanted_stats": [],
+    "starting_weapon": "weapon_knife_1",
+    "weapon_classes": [
+      "set_precise"
+    ],
+    "weapon_delivery": "melee"
+  },
+  "predictions": {
+    "primary_stat": "crit chance",
+    "secondary_stat": "melee damage",
+    "weapon_class": "blade",
+    "weakest_wave": 12
+  },
+  "committed_at": "20260901T191635Z",
+  "verdicts": {
+    "primary_stat": {
+      "predicted": "crit chance",
+      "verdict": "unscorable",
+      "why": "this character wants no stat the game names"
+    },
+    "secondary_stat": {
+      "predicted": "melee damage",
+      "verdict": "unscorable",
+      "why": "the game names only one stat this character wants"
+    },
+    "weapon_class": {
+      "predicted": "blade",
+      "verdict": "miss",
+      "accepted": [
+        "precise"
+      ],
+      "why": "the starting weapon may carry several classes; any of them scores"
+    },
+    "weakest_wave": {
+      "predicted": 12,
+      "verdict": "pending",
+      "why": "no run to compare against yet; settle the drill after playing it"
+    }
+  },
+  "revealed_at": "20260901T191638Z",
+  "actual_wave": null,
+  "settled_at": null
+}
