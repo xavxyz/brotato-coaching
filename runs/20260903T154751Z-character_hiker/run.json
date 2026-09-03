@@ -1,0 +1,23 @@
+{
+  "character": "character_hiker",
+  "danger": 2,
+  "ended_at": "2026-09-03T15:48:00.036Z",
+  "last_captured_at": "2026-09-03T15:47:57.934Z",
+  "run_id": "20260903T154751Z-character_hiker",
+  "snapshots": [
+    {
+      "captured_at": "2026-09-03T15:47:51.646Z",
+      "digest": "5a724f89cb8d392bd29096aaeadeb87a06a2ddd7bbb44c314a3baa924a72f4b3",
+      "file": "0001.json",
+      "waves_cleared": 1
+    },
+    {
+      "captured_at": "2026-09-03T15:47:57.934Z",
+      "digest": "abc50ab7e7d92aa2a49bbd7c53ec5185513e74161b3e217ccd5ea443ac0d4eb9",
+      "file": "0002.json",
+      "waves_cleared": 1
+    }
+  ],
+  "started_at": "2026-09-03T15:47:51.645Z",
+  "zone": 1
+}
