@@ -9,7 +9,7 @@ comfortable comes up.
 
 "Reasoning the player has never had to do" is read off the stats the game says a
 character wants. Those stats are an **archetype** seen from the data's side —
-`CONTEXT.md` defines one as the characters that reward the same reasoning, and
+`GLOSSARY.md` defines one as the characters that reward the same reasoning, and
 the characters that want Elemental Damage do, whatever else differs between them.
 
 The reasoning this module hands back is **counts only, never stat names**. It is

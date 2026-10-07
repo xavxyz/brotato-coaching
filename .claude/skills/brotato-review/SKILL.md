@@ -112,5 +112,5 @@ itself on record.
 
 ## Vocabulary
 
-Use `CONTEXT.md`'s words: run, wave, danger, zone, character, build, run record,
+Use `GLOSSARY.md`'s words: run, wave, danger, zone, character, build, run record,
 learning record. Not "game", "round", "difficulty", "loadout", "post-mortem".

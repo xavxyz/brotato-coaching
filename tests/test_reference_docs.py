@@ -5,7 +5,7 @@ condition under which a stale number does the most damage. So every number in on
 is a derived claim, carrying a claim path this suite re-derives, and every page
 carries the patch stamp saying which build those claims were checked against. The
 claim path grammar and the re-derivation live in `pages.py`, shared with lessons;
-`CONTEXT.md` defines the terms.
+`GLOSSARY.md` defines the terms.
 """
 
 from __future__ import annotations

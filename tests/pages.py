@@ -7,7 +7,7 @@ every number a page prints is a **derived claim**: it carries a **claim path** i
 this module re-derives it. A **cited claim** is the other kind, checked by rereading
 its source in `RESOURCES.md`, and nothing here can touch one.
 
-The claim path grammar, in full. It lives here rather than in `CONTEXT.md` because
+The claim path grammar, in full. It lives here rather than in `GLOSSARY.md` because
 it names fields of the extracted data and moves when they do; the glossary defines
 what a claim path is, not which paths exist.
 

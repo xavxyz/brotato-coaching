@@ -27,7 +27,7 @@ rate per dimension, counting only what could have been wrong.
 Every method returns the JSON document the matching CLI mode prints, and every
 refusal is a `PrepRefused` carrying the sentence to show the player.
 
-Ticket #10 calls the third prediction a "weapon archetype". `CONTEXT.md` reserves
+Ticket #10 calls the third prediction a "weapon archetype". `GLOSSARY.md` reserves
 **archetype** for a family of characters, so this package says **weapon class**
 throughout, as `docs/research/weapon-classes.md` does.
 """

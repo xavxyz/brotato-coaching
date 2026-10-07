@@ -111,7 +111,7 @@ error messages deliberately do not echo it back.
 | Path | What it holds |
 | --- | --- |
 | `MISSION.md` | The reason for learning, and the honest baseline it is measured against. |
-| `CONTEXT.md` | The domain glossary — the game's vocabulary and the workspace's, one meaning each. |
+| `GLOSSARY.md` | The domain glossary — the game's vocabulary and the workspace's, one meaning each. |
 | `NOTES.md` | Standing preferences, and JPot's recorded heuristics. |
 | `RESOURCES.md` | The sources every cited claim names, and the workspace's patch stamp. |
 | `docs/adr/` | Decisions, with the context that produced them. |

@@ -45,7 +45,7 @@ A list of options read first silently rewrites what you knew.
 
 4. **The first answer is the only one.** A question locks once answered. It is
    not scored, and no tally is kept anywhere: the number this workspace tracks is
-   the drill's prediction hit rate (`CONTEXT.md`), and a second measurement of the
+   the drill's prediction hit rate (`GLOSSARY.md`), and a second measurement of the
    same thing, taken less rigorously, would only dilute it.
 
 5. **The component lives in `assets/`, and a lesson inlines nothing.** `quiz.js`

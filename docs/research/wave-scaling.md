@@ -5,7 +5,7 @@ sources name their own patches, some newer. Source ids `WAVE-S1`–`WAVE-S14` an
 open questions `WAVE-Q1`–`WAVE-Q7` are defined in `RESOURCES.md`; read the access notes there
 before trusting a constant.
 
-Vocabulary follows `CONTEXT.md`: **wave**, **Danger**, **zone**, **run**.
+Vocabulary follows `GLOSSARY.md`: **wave**, **Danger**, **zone**, **run**.
 
 ## Wave structure
 

@@ -62,7 +62,7 @@ Resolving them is `gamedata`'s job (spec unknown #2), not `runlog`'s.
    also starts a new run.
 
    Those three hold steady within a run by definition, not by observation:
-   CONTEXT.md has Danger as "the difficulty tier a run is played at" and Zone as
+   GLOSSARY.md has Danger as "the difficulty tier a run is played at" and Zone as
    "selected before a run". If a future patch makes either change mid-run, this
    rule splits one run across several directories, which is loud in `runs` rather
    than silent — the counts will not add up.

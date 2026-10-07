@@ -5,7 +5,7 @@ sources name their own patches, some newer. Source ids `WEAP-S1`–`WEAP-S18` an
 open questions `WEAP-Q1`–`WEAP-Q8` are defined in `RESOURCES.md`; read the access notes there
 before trusting a constant.
 
-Note on vocabulary: the game calls these **weapon classes** or **sets**. `CONTEXT.md` reserves
+Note on vocabulary: the game calls these **weapon classes** or **sets**. `GLOSSARY.md` reserves
 **archetype** for a family of *characters*, so this file says "class" throughout. Ticket #4 calls
 this topic "weapon archetypes"; that is the ticket's wording, not the glossary's.
 

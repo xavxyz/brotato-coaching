@@ -276,7 +276,7 @@ body > footer {
 }
 
 /* The page's patch stamp: the game build it was written against, and the one its
-   derived claims were last rechecked against. See CONTEXT.md. */
+   derived claims were last rechecked against. See GLOSSARY.md. */
 .patch-stamp {
   display: inline-block;
   margin-top: 0.85rem;

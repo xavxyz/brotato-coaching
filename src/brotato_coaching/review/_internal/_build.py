@@ -161,7 +161,7 @@ def _tier(weapon: Mapping[str, Any]) -> int | None:
 
     The game writes `"tier": "3"` for `weapon_shuriken_4`. Reporting the storage
     form would put a 3 next to an id ending in 4 in every review — the same trap
-    `difficulty_value` sets, and CONTEXT.md's rule is to report the name rather
+    `difficulty_value` sets, and GLOSSARY.md's rule is to report the name rather
     than the storage.
     """
     stored = _number(weapon.get("tier"))

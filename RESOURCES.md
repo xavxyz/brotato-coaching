@@ -171,7 +171,7 @@ Cited as `WAVE-Sn`; see `docs/research/wave-scaling.md`.
 
 ## Weapon classes
 
-Ticket #4 calls this topic "weapon archetypes". `CONTEXT.md` reserves **archetype** for a family of
+Ticket #4 calls this topic "weapon archetypes". `GLOSSARY.md` reserves **archetype** for a family of
 *characters*, and the game itself calls these **classes** or **sets**, so the register uses "class".
 
 Cited as `WEAP-Sn`; see `docs/research/weapon-classes.md`.
